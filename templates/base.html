@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: rgb(29, 0, 63);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    .nav {
+      background-color: #030550;
+      width: 100%;
+      height: 50px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      box-shadow: 0px 5px 10px #f8f8f8;
+    }
+
+    .nav li {
+      list-style: none;
+    }
+
+    .nav li a {
+      text-decoration: none;
+      font-size: 15px;
+      text-transform: uppercase;
+      font-family: sans-serif;
+      font-weight: 500;
+      cursor: pointer;
+      padding: 10px 10px;
+      transition: all 300ms ease-in;
+      color: #fff;
+    }
+
+    li a:hover {
+      background-color: #ff1232;
+      border-radius: 6px;
+      color: #fff;
+      box-shadow: 0px 2px 6px #a7a7a7;
+    }
+
+    footer p {
+      background-color: #ff1232;
+      text-align: center;
+      font-family: sans-serif;
+      font-size: 15px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav class="nav">
+      <li><a href="/">Home</a></li>
+      <li><a href="/About">About</a></li>
+      <li><a href="/Course">Course</a></li>
+      <li><a href="/Contact">Contact</a></li>
+    </nav>
+  </header>
+  <main>{%block content%} {%endblock%}</main>
+
+  <footer>
+    <p>@copyright 2025 All reserved</p>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,51 @@
+{% extends "base.html" %} {%block content%}
+<style>
+  body {
+    position: relative;
+  }
+
+  .container {
+    width: 100vw;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+  }
+
+  img {
+    width: 240px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 10px rgb(255, 255, 255);
+    transition: all 300ms ease-in;
+  }
+
+  img:hover {
+    transform: scale(1.1);
+  }
+
+  h2 {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    font-size: 35px;
+    font-family: serif;
+    text-transform: uppercase;
+  }
+
+  h2 span {
+    color: aqua;
+  }
+</style>
+
+<h2><span>Course</span> Page</h2>
+<div class="container">
+  <img src="../static/imges/WhatsApp Image 2025-10-04 at 9.08.15 PM (1).jpeg" />
+  <img src="../static/imges/WhatsApp Image 2025-10-04 at 9.08.15 PM.jpeg" />
+
+  <img src="../static/imges/WhatsApp Image 2025-10-04 at 9.08.16 PM.jpeg" />
+</div>
+
+{%endblock%}

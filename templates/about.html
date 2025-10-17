@@ -1,0 +1,42 @@
+{% extends "base.html" %} {%block content%}
+<style>
+  .container {
+    height: 580px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 10px;
+  }
+
+  img {
+    width: 350px;
+    border-radius: 50%;
+    border: 5px solid #ffff;
+    box-shadow: 0px 0px 20px rgba(0, 255, 0, 0.867);
+  }
+
+  .info h3 {
+    color: #fff;
+    font-size: 30px;
+  }
+
+  .info h4 {
+    color: #fff;
+    text-align: center;
+    font-size: 20px;
+  }
+</style>
+
+<div class="container">
+  <div class="img-box">
+    <img src="../static/imges/naidu2.jpeg" />
+  </div>
+  <div class="info">
+    <h3>Hello, Yugandhar Naidu</h3>
+    <br />
+    <h4>Welcome To About Page!</h4>
+  </div>
+</div>
+
+{%endblock%}
